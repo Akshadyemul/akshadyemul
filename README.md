@@ -26,7 +26,6 @@ Check out my portfolio:
 ### 📌 Goals
 - Crack good internship opportunities  
 - Strengthen DSA and core CS fundamentals  
-- Prepare for masters abroad with scholarship  
 
 ---
 
