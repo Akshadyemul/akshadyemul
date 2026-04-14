@@ -7,7 +7,6 @@ I’m **Akshad Yemul**
 - 💻 Programmer using **Python** and **C++** 
 - 📚 Currently practicing **Data Structures & Algorithms**  
 - 🚀 Focused on improving problem-solving and core concepts
-- 🌍 Interested in learning new spoken languages  
 
 ---
 
