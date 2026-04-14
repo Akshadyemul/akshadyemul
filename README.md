@@ -1,16 +1,40 @@
 ## Hi there 👋
 
-<!--
-**Akshadyemul/akshadyemul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m **Akshad Yemul**
 
-Here are some ideas to get you started:
+- 🎓 CSE pre-final year student  
+- 🐧 Linux user for 3+ years  
+- 💻 Programmer using **Python** and **C++** 
+- 📚 Currently practicing **Data Structures & Algorithms**  
+- 🚀 Focused on improving problem-solving and core concepts
+- 🌍 Interested in learning new spoken languages  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌐 Portfolio
+Check out my portfolio:  
+👉 https://portfolio-website-seven-mu-42.vercel.app/
+
+---
+
+### ⚙️ Tech Stack
+- Languages: Python, C++   
+- Tools: Git, Linux, VS code
+- Interests: DSA
+  
+---
+
+### 📌 Goals
+- Crack good internship opportunities  
+- Strengthen DSA and core CS fundamentals  
+- Prepare for masters abroad with scholarship  
+
+---
+
+### 📫 Connect with me
+- GitHub: https://github.com/Akshadyemul
+- Portfolio: https://portfolio-website-seven-mu-42.vercel.app/
+
+---
+
+⭐ *Always learning, always building*
