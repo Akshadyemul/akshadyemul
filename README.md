@@ -3,7 +3,7 @@
 I’m **Akshad Yemul**
 
 - 🎓 CSE pre-final year student  
-- 🐧 Linux user for 3+ years  
+- 🐧 Linux user
 - 💻 Programmer using **Python** and **C++** 
 - 📚 Currently practicing **Data Structures & Algorithms**  
 - 🚀 Focused on improving problem-solving and core concepts
@@ -19,7 +19,7 @@ Check out my portfolio:
 ### ⚙️ Tech Stack
 - Languages: Python, C++   
 - Tools: Git, Linux, VS code
-- Interests: DSA
+- Interests: DSA, Machine Learning
   
 ---
 
