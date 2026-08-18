@@ -2,7 +2,7 @@
 
 I’m **Akshad Yemul**
 
-- 🎓 CSE pre-final year student  
+- 🎓 CSE final year student  
 - 🐧 Linux user
 - 💻 Programmer using **Python** and **C++** 
 - 📚 Currently practicing **Data Structures & Algorithms**  
